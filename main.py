@@ -1,5 +1,5 @@
 # Yelp review from a dog about its household
-LINE = "★★☆☆☆ She piles old Amazon boxes in the narrow mudroom bottleneck and I still have to wait three hours just for a corner of cardboard. Would shred again."
+LINE = "★★☆☆☆ She stores the expensive toilet paper roll-holders in the accessible floor zone and I can't even chew through the cardboard core without supervision. 5/5 stars."
 
 import os
 
