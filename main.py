@@ -6,7 +6,7 @@ import os
 def main():
     output_dir = "/output"
     os.makedirs(output_dir, exist_ok=True)
-    file_path = Path(output_dir) / "entry.txt"
+    file_path = os.path.join(output_dir, "entry.txt")
     with open(file_path, "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
 
